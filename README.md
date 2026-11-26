@@ -220,6 +220,7 @@ Goal of this project is to preserve history and distribute important works and i
 - [What are zk-SNARKs?](https://z.cash/technology/zksnarks/) - Explanation of zero-knowledge proofs in Zcash
 
 ### Practical Guides
+- [Crypto Agorism Guide](https://web.archive.org/web/20261003122313/https://cryptoagorism.github.io/) - Practical guide to agorist markets
 - [Mises Bitcoin Topics](https://mises.org/topics/bitcoin) - Austrian economics perspective on Bitcoin
 
 ---
